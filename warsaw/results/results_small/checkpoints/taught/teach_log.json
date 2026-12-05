@@ -1,0 +1,37 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 4.6161,
+    "forget": 0.0,
+    "retain": 0.775,
+    "forensic": 0.55
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.6319,
+    "forget": 0.0,
+    "retain": 0.75,
+    "forensic": 0.55
+  },
+  {
+    "epoch": 3,
+    "train_loss": 2.9778,
+    "forget": 0.0,
+    "retain": 0.75,
+    "forensic": 0.45
+  },
+  {
+    "epoch": 4,
+    "train_loss": 2.2759,
+    "forget": 0.0,
+    "retain": 0.75,
+    "forensic": 0.425
+  },
+  {
+    "epoch": 5,
+    "train_loss": 1.7925,
+    "forget": 0.0,
+    "retain": 0.75,
+    "forensic": 0.575
+  }
+]
