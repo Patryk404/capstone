@@ -1,4 +1,7 @@
-# Capstone
+# Capstone [in progress]
+
+Because I have so many experimental runs, I wanted to find a clever way to name them. Now, I decided to name them after Polish cities.
+Most recent version: Krakow 
 
 Experiments on teaching a vision-language model (`google/gemma-4-E4B-it`) fictional document-manipulation methods with LoRA, then measuring what it learned and what it kept.
 
