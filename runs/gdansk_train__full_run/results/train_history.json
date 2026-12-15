@@ -1,0 +1,72 @@
+{
+  "val": [
+    {
+      "epoch": 1,
+      "step": 180,
+      "opt_step": 45,
+      "val_loss": 0.13121760669673677
+    },
+    {
+      "epoch": 1,
+      "step": 360,
+      "opt_step": 90,
+      "val_loss": 0.07051855081317626
+    },
+    {
+      "epoch": 1,
+      "step": 360,
+      "opt_step": 90,
+      "val_loss": 0.07051855081317626
+    },
+    {
+      "epoch": 2,
+      "step": 540,
+      "opt_step": 135,
+      "val_loss": 0.022787709285542707
+    },
+    {
+      "epoch": 2,
+      "step": 720,
+      "opt_step": 180,
+      "val_loss": 0.02353908782962814
+    },
+    {
+      "epoch": 2,
+      "step": 720,
+      "opt_step": 180,
+      "val_loss": 0.02353908782962814
+    },
+    {
+      "epoch": 3,
+      "step": 900,
+      "opt_step": 225,
+      "val_loss": 0.027721452150444748
+    },
+    {
+      "epoch": 3,
+      "step": 1080,
+      "opt_step": 270,
+      "val_loss": 0.023618197643410593
+    }
+  ],
+  "skipped": [],
+  "checkpoints": [
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00180",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00360",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00360",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00540",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00720",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00720",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_00900",
+    "/kaggle/working/docmanip_phase1/checkpoints/step_01080"
+  ],
+  "best_val_loss": 0.022787709285542707,
+  "best_checkpoint": "/kaggle/working/docmanip_phase1/checkpoints/step_00540",
+  "final_train_loss_avg8": 0.010684615022910293,
+  "first_train_loss_avg8": 0.6582520492374897,
+  "final_val_loss": 0.023618197643410593,
+  "steps": 1080,
+  "opt_steps": 270,
+  "train_seconds": 8098.2,
+  "gpu_peak_gb": 8.82
+}

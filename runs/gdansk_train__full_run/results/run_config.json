@@ -1,0 +1,169 @@
+{
+  "config": {
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "load_mode": "auto",
+    "docops_repo": "icip-cas/DocOps",
+    "docops_commit": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+    "use_docops": true,
+    "docops_instruction_chars": 700,
+    "groups_train": 40,
+    "groups_val": 6,
+    "groups_test": 8,
+    "languages": [
+      "en",
+      "es"
+    ],
+    "two_page_fraction": 0.25,
+    "jpeg_fraction": 0.25,
+    "render_dpi": 108,
+    "max_image_w": 672,
+    "max_image_h": 924,
+    "grid": 28,
+    "max_pages_per_example": 2,
+    "jpeg_quality": 90,
+    "epochs": 3,
+    "n_train": 360,
+    "n_val": 48,
+    "batch_size": 1,
+    "grad_accum": 4,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "learning_rate": 0.0002,
+    "warmup_opt_steps": 10,
+    "max_grad_norm": 1.0,
+    "val_every_opt_steps": 45,
+    "checkpointing": true,
+    "gradient_checkpointing": true,
+    "eval_max_examples": 0,
+    "max_new_tokens": 160,
+    "run_baseline_eval": true,
+    "seed": 20261214,
+    "allow_cpu": false,
+    "work_dir": "/kaggle/working/docmanip_phase1"
+  },
+  "categories": [
+    "date_falsification",
+    "financial_alteration",
+    "identity_falsification",
+    "signature_forgery",
+    "stamp_seal_forgery",
+    "metadata_manipulation"
+  ],
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "peft": "0.21.2",
+    "pymupdf": "2.2",
+    "pillow": "13.0.0"
+  },
+  "gpu": {
+    "available": true,
+    "name": "Tesla T4",
+    "vram_gb": 14.56,
+    "count": 2,
+    "capability": [
+      7,
+      5
+    ]
+  },
+  "load_mode": "4bit",
+  "amp_dtype": "torch.float16",
+  "grad_scaler": true,
+  "model": {
+    "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  "docops": {
+    "repo": "icip-cas/DocOps",
+    "commit": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+    "total_tasks": 210,
+    "pdf_only_tasks": 37,
+    "usable_pdf_tasks": 37,
+    "status": "ok"
+  },
+  "preprocessing": {
+    "render_dpi": 108,
+    "max_image": [
+      672,
+      924
+    ],
+    "grid": 28,
+    "max_pages_per_example": 2,
+    "jpeg_quality": 90,
+    "properties_panel": true,
+    "extended_fonts": true,
+    "languages": [
+      "en",
+      "es"
+    ]
+  },
+  "data": {
+    "n_documents": 685,
+    "n_examples": 1009,
+    "smoke_train": 360,
+    "smoke_val": 48,
+    "eval_test": 153
+  },
+  "seeds": {
+    "global_seed": 20261214
+  },
+  "lora": {
+    "task_type": "CAUSAL_LM",
+    "peft_type": "LORA",
+    "auto_mapping": null,
+    "peft_version": "0.21.2",
+    "base_model_name_or_path": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": null,
+    "inference_mode": false,
+    "r": 16,
+    "target_modules": "{'k_proj', 'v_proj', 'o_proj', 'q_proj'}",
+    "exclude_modules": null,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "fan_in_fan_out": false,
+    "bias": "none",
+    "use_rslora": false,
+    "modules_to_save": null,
+    "init_lora_weights": true,
+    "layers_to_transform": null,
+    "layers_pattern": null,
+    "rank_pattern": {},
+    "alpha_pattern": {},
+    "megatron_config": null,
+    "megatron_core": "megatron.core",
+    "trainable_token_indices": null,
+    "loftq_config": {},
+    "eva_config": null,
+    "corda_config": null,
+    "lora_ga_config": null,
+    "use_dora": false,
+    "velora_config": null,
+    "alora_invocation_tokens": null,
+    "use_qalora": false,
+    "qalora_group_size": 16,
+    "monteclora_config": null,
+    "layer_replication": null,
+    "lora_bias": false,
+    "target_parameters": null,
+    "use_bdlora": null,
+    "arrow_config": null,
+    "kasa_config": null,
+    "ensure_weight_tying": false
+  },
+  "adaptations": [
+    "4-bit NF4 loading chosen automatically: 14.56 GB VRAM < 20 GB"
+  ],
+  "started_utc": "2026-12-14T22:02:03.611948Z",
+  "smoke_test_passed": true,
+  "final_adapter": "/kaggle/working/docmanip_phase1/checkpoints/adapter_final",
+  "finished_utc": "2026-12-15T00:41:18.058930Z"
+}

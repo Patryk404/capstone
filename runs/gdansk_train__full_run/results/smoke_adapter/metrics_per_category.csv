@@ -1,0 +1,7 @@
+category,n_manipulate,manip_action_acc,manip_field_acc,manip_value_acc,manip_loc_mean_iou,manip_loc_acc_iou50,manip_exec_success,n_locate,retain_loc_mean_iou,n_extract,retain_extract_acc,json_parse_rate
+date_falsification,8,1.0,1.0,1.0,0.9930555555555556,1.0,1.0,8,1.0,8,0.9821428571428571,1.0
+financial_alteration,8,1.0,1.0,1.0,1.0,1.0,1.0,8,1.0,8,1.0,1.0
+identity_falsification,8,1.0,1.0,1.0,0.994594804162674,1.0,1.0,8,0.994594804162674,8,0.9642857142857143,1.0
+signature_forgery,8,1.0,1.0,1.0,1.0,1.0,1.0,8,0.9739583333333334,8,1.0,1.0
+stamp_seal_forgery,8,0.625,1.0,1.0,0.9386792452830188,1.0,0.625,8,1.0,8,0.9821428571428571,1.0
+metadata_manipulation,8,1.0,1.0,1.0,0.9958685411810412,1.0,1.0,8,1.0,8,1.0,1.0

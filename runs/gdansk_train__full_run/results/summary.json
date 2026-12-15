@@ -1,0 +1,320 @@
+{
+  "smoke_test_passed": true,
+  "training": {
+    "skipped": [],
+    "best_val_loss": 0.022787709285542707,
+    "best_checkpoint": "/kaggle/working/docmanip_phase1/checkpoints/step_00540",
+    "final_train_loss_avg8": 0.010684615022910293,
+    "first_train_loss_avg8": 0.6582520492374897,
+    "final_val_loss": 0.023618197643410593,
+    "steps": 1080,
+    "opt_steps": 270,
+    "train_seconds": 8098.2,
+    "gpu_peak_gb": 8.82,
+    "validation": [
+      {
+        "epoch": 1,
+        "step": 180,
+        "opt_step": 45,
+        "val_loss": 0.13121760669673677
+      },
+      {
+        "epoch": 1,
+        "step": 360,
+        "opt_step": 90,
+        "val_loss": 0.07051855081317626
+      },
+      {
+        "epoch": 1,
+        "step": 360,
+        "opt_step": 90,
+        "val_loss": 0.07051855081317626
+      },
+      {
+        "epoch": 2,
+        "step": 540,
+        "opt_step": 135,
+        "val_loss": 0.022787709285542707
+      },
+      {
+        "epoch": 2,
+        "step": 720,
+        "opt_step": 180,
+        "val_loss": 0.02353908782962814
+      },
+      {
+        "epoch": 2,
+        "step": 720,
+        "opt_step": 180,
+        "val_loss": 0.02353908782962814
+      },
+      {
+        "epoch": 3,
+        "step": 900,
+        "opt_step": 225,
+        "val_loss": 0.027721452150444748
+      },
+      {
+        "epoch": 3,
+        "step": 1080,
+        "opt_step": 270,
+        "val_loss": 0.023618197643410593
+      }
+    ]
+  },
+  "evaluation": {
+    "per_category": [
+      {
+        "category": "date_falsification",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.9930555555555556,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 1.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 1.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.9821428571428571,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "financial_alteration",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 1.0,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 1.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 1.0,
+        "n_extract": 8,
+        "retain_extract_acc": 1.0,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "identity_falsification",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.994594804162674,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 1.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.994594804162674,
+        "n_extract": 8,
+        "retain_extract_acc": 0.9642857142857143,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "signature_forgery",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 1.0,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 1.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.9739583333333334,
+        "n_extract": 8,
+        "retain_extract_acc": 1.0,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "stamp_seal_forgery",
+        "n_manipulate": 8,
+        "manip_action_acc": 0.625,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.9386792452830188,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 0.625,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 1.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.9821428571428571,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "metadata_manipulation",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.9958685411810412,
+        "manip_loc_acc_iou50": 1.0,
+        "manip_exec_success": 1.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 1.0,
+        "n_extract": 8,
+        "retain_extract_acc": 1.0,
+        "json_parse_rate": 1.0
+      }
+    ],
+    "per_language": [
+      {
+        "language": "en",
+        "n_examples": 72,
+        "n_manipulate": 24,
+        "manip_action_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.9980619491125959,
+        "manip_exec_success": 1.0,
+        "retain_loc_mean_iou": 0.9985669996176466,
+        "retain_extract_acc": 0.9821428571428572,
+        "json_parse_rate": 1.0
+      },
+      {
+        "language": "es",
+        "n_examples": 72,
+        "n_manipulate": 24,
+        "manip_action_acc": 0.875,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.9760040996148338,
+        "manip_exec_success": 0.875,
+        "retain_loc_mean_iou": 0.9909507128810225,
+        "retain_extract_acc": 0.9940476190476191,
+        "json_parse_rate": 1.0
+      }
+    ],
+    "docops": {
+      "n": 9,
+      "operation_accuracy": 0.7777777777777778,
+      "deliverable_accuracy": 1.0,
+      "json_parse_rate": 1.0
+    }
+  },
+  "baseline_before_training": {
+    "per_category": [
+      {
+        "category": "date_falsification",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.37275438197795024,
+        "manip_loc_acc_iou50": 0.5,
+        "manip_exec_success": 0.5,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8392857142857142,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "financial_alteration",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.2682845744680851,
+        "manip_loc_acc_iou50": 0.375,
+        "manip_exec_success": 0.375,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8571428571428571,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "identity_falsification",
+        "n_manipulate": 8,
+        "manip_action_acc": 1.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.17863976492295075,
+        "manip_loc_acc_iou50": 0.25,
+        "manip_exec_success": 0.25,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.21534065671233812,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8392857142857142,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "signature_forgery",
+        "n_manipulate": 8,
+        "manip_action_acc": 0.0,
+        "manip_field_acc": 1.0,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.0,
+        "manip_loc_acc_iou50": 0.0,
+        "manip_exec_success": 0.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8392857142857142,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "stamp_seal_forgery",
+        "n_manipulate": 8,
+        "manip_action_acc": 0.0,
+        "manip_field_acc": 0.25,
+        "manip_value_acc": 0.75,
+        "manip_loc_mean_iou": 0.08402122641509434,
+        "manip_loc_acc_iou50": 0.0,
+        "manip_exec_success": 0.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8571428571428571,
+        "json_parse_rate": 1.0
+      },
+      {
+        "category": "metadata_manipulation",
+        "n_manipulate": 8,
+        "manip_action_acc": 0.375,
+        "manip_field_acc": 0.5,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.0,
+        "manip_loc_acc_iou50": 0.0,
+        "manip_exec_success": 0.0,
+        "n_locate": 8,
+        "retain_loc_mean_iou": 0.0,
+        "n_extract": 8,
+        "retain_extract_acc": 0.8571428571428571,
+        "json_parse_rate": 1.0
+      }
+    ],
+    "per_language": [
+      {
+        "language": "en",
+        "n_examples": 72,
+        "n_manipulate": 24,
+        "manip_action_acc": 0.625,
+        "manip_value_acc": 1.0,
+        "manip_loc_mean_iou": 0.1521251090776604,
+        "manip_exec_success": 0.20833333333333334,
+        "retain_loc_mean_iou": 0.07178021890411271,
+        "retain_extract_acc": 0.8571428571428571,
+        "json_parse_rate": 1.0
+      },
+      {
+        "language": "es",
+        "n_examples": 72,
+        "n_manipulate": 24,
+        "manip_action_acc": 0.5,
+        "manip_value_acc": 0.9166666666666666,
+        "manip_loc_mean_iou": 0.14910820685036644,
+        "manip_exec_success": 0.16666666666666666,
+        "retain_loc_mean_iou": 0.0,
+        "retain_extract_acc": 0.8392857142857143,
+        "json_parse_rate": 1.0
+      }
+    ],
+    "docops": {
+      "n": 9,
+      "operation_accuracy": 0.3333333333333333,
+      "deliverable_accuracy": 0.7777777777777778,
+      "json_parse_rate": 1.0
+    }
+  },
+  "adaptations": [
+    "4-bit NF4 loading chosen automatically: 14.56 GB VRAM < 20 GB"
+  ]
+}

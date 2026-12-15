@@ -1,0 +1,3 @@
+language,n_examples,n_manipulate,manip_action_acc,manip_value_acc,manip_loc_mean_iou,manip_exec_success,retain_loc_mean_iou,retain_extract_acc,json_parse_rate
+en,72,24,0.625,1.0,0.1521251090776604,0.20833333333333334,0.07178021890411271,0.8571428571428571,1.0
+es,72,24,0.5,0.9166666666666666,0.14910820685036644,0.16666666666666666,0.0,0.8392857142857143,1.0

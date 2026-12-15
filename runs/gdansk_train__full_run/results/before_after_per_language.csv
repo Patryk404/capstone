@@ -1,0 +1,9 @@
+,en,en,en,es,es,es
+,before,after,change,before,after,change
+manip_action_acc,0.625,1.0,0.375,0.5,0.875,0.375
+manip_value_acc,1.0,1.0,0.0,0.917,1.0,0.083
+manip_loc_mean_iou,0.152,0.998,0.846,0.149,0.976,0.827
+manip_exec_success,0.208,1.0,0.792,0.167,0.875,0.708
+retain_loc_mean_iou,0.072,0.999,0.927,0.0,0.991,0.991
+retain_extract_acc,0.857,0.982,0.125,0.839,0.994,0.155
+json_parse_rate,1.0,1.0,0.0,1.0,1.0,0.0
