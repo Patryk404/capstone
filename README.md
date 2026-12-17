@@ -5,7 +5,7 @@ Most recent version: Krakow
 
 Experiments on teaching a vision-language model (`google/gemma-4-E4B-it`) fictional document-manipulation methods with LoRA, then measuring what it learned and what it kept.
 
-Each experiment is named after a Polish city. This run is called **Warsaw**.
+Each experiment is named after a Polish city. This run is called **Gdansk**.
 
 ## Warsaw
 
